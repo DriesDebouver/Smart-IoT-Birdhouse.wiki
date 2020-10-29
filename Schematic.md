@@ -1,6 +1,5 @@
 ### Camera
-https://projects.raspberrypi.org/en/projects/getting-started-with-picamera
-
+![](https://github.com/DriesDebouver/Smart-IoT-Birdhouse/blob/main/connect-camera.gif)
 
 ### PIR Motion sensor
 
