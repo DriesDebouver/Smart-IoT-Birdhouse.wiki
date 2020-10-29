@@ -9,5 +9,6 @@
 8. Click on the right side on your username and choose **Settings**.
 9. On your left side under **Admin** choose **Storage**.
 10. Choose a **Folder name**, pick "local" at **External storage** and at **Configuration** typ: **/home/pi/Birdhouse/videos**.
+11. Go back to the ownCloud homepage and you will have your new folder where al your video's will be saved and synchronized.
 
 [Back to home](https://github.com/DriesDebouver/Smart-IoT-Birdhouse/wiki)
