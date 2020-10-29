@@ -12,6 +12,7 @@ Birdhouse with a camera that records video's when motion is detected inside. Vid
 
 ## Schematic
 Wiring, camera connection, sensor connection
+[Link to Schematic](https://github.com/DriesDebouver/Smart-IoT-Birdhouse/wiki/Schematic)
 
 ## Installation
 ### File sharing
