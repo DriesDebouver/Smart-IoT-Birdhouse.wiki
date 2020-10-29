@@ -3,7 +3,11 @@
 3. Run the installation script by typing: **./installationscript.sh** and wait a very long time...
 4. Go to http://192.168.50.1/owncloud and you will see this:
 ...
-5. First choose a username and password for your account
-6. Click on "Finish installation"
+5. First choose a username and password for your account and don't touch anything else.
+6. Click on "Finish installation". This will take a while but that is normal.
+7. If everything went right you are now in your ownCloud server.
+8. Click on the right side on your username and choose **Settings**.
+9. On your left side under **Admin** choose **Storage**.
+10. Choose a **Folder name**, pick "local" at **External storage** and at **Configuration** typ: **/home/pi/Birdhouse/videos**.
 
 [Back to home](https://github.com/DriesDebouver/Smart-IoT-Birdhouse/wiki)
