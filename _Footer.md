@@ -1,1 +1,1 @@
-© 2020 Dries Debouver - Project for the Internet of Things education
+© 2020 Dries Debouver - Project for Embedded Systems Application in the Internet of Things education
