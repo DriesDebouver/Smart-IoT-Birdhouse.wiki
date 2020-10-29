@@ -12,14 +12,23 @@ Birdhouse with a camera that records video's when motion is detected inside. Vid
 
 ## Schematic
 Wiring, camera connection, sensor connection.
-[Link to Schematic](https://github.com/DriesDebouver/Smart-IoT-Birdhouse/wiki/Schematic)
+[Link](https://github.com/DriesDebouver/Smart-IoT-Birdhouse/wiki/Schematic)
 
 ## Installation
+### Python program
+Explanation about the Python program.
+[Link](https://github.com/DriesDebouver/Smart-IoT-Birdhouse/wiki/Python-program)
+
 ### File sharing
+Instructions to install the ownCloud server.
+[Link](https://github.com/DriesDebouver/Smart-IoT-Birdhouse/wiki/File-sharing)
 
 ### WiFi acces point
+Instructions to make a WiFi acces point.
+[Link](https://github.com/DriesDebouver/Smart-IoT-Birdhouse/wiki/WiFi-acces-point)
 
 ### Script
-
+Instructions to install everything with a script.
+[Link](https://github.com/DriesDebouver/Smart-IoT-Birdhouse/wiki/Script)
 
 
