@@ -11,7 +11,7 @@ Birdhouse with a camera that records video's when motion is detected inside. Vid
 - PiJuice Solar Panel 6, 12, 22 or 40 Watt
 
 ## Schematic
-Wiring, camera connection, sensor connection
+Wiring, camera connection, sensor connection.
 [Link to Schematic](https://github.com/DriesDebouver/Smart-IoT-Birdhouse/wiki/Schematic)
 
 ## Installation
