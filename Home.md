@@ -1,6 +1,10 @@
 Welcome to the Smart-IoT-Birdhouse wiki!
 
-In this project we make a birdhouse with a camera that records video's when motion is detected inside. Video's are saved on a USB stick and uploaded to a ownCloud storage server. The Raspberry Pi has a battery and solar panel so it doesn't need power. The Raspberry Pi is configured as a acces point so it doesn't need a internet connection. When you come near the birdhouse with a device you can go on the ip address from the Raspberry Pi and acces the videos.
+In this project we make a birdhouse with a camera that records video's when motion is detected inside.
+Video's are saved on a ownCloud storage server running on the Raspberry Pi.
+The Raspberry Pi has a battery and solar panel so it doesn't need power.
+The Raspberry Pi is configured as a acces point/gateway so it doesn't need a internet connection but serves as a network to connect with.
+When you come near the birdhouse with a device you can connect on the network, go on the ip address from the Raspberry Pi and acces the videos in the cloud.
 
 ## Parts
 - Raspberry Pi 4 with Raspberry Pi OS (previously called Raspbian)
@@ -13,7 +17,7 @@ In this project we make a birdhouse with a camera that records video's when moti
 [More information about the parts](https://github.com/DriesDebouver/Smart-IoT-Birdhouse/wiki/Parts)
 
 ## Schematic
-Wiring, camera connection, sensor connection.
+Connecting the Raspberry Pi camera module and PIR motion sensor.
 
 [Click here](https://github.com/DriesDebouver/Smart-IoT-Birdhouse/wiki/Schematic)
 
@@ -24,7 +28,7 @@ Explanation about the Python program.
 
 ## Installation
 ### File sharing
-Instructions to install the ownCloud server.
+Explanation about ownCloud and the instructions to install the ownCloud server.
 
 [Click here](https://github.com/DriesDebouver/Smart-IoT-Birdhouse/wiki/File-sharing)
 
