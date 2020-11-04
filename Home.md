@@ -33,7 +33,7 @@ Explanation about ownCloud and the instructions to install the ownCloud server.
 [Click here](https://github.com/DriesDebouver/Smart-IoT-Birdhouse/wiki/File-sharing)
 
 ### WiFi acces point
-Instructions to make a WiFi acces point.
+Explanation about the WiFi acces point and how to make one.
 
 [Click here](https://github.com/DriesDebouver/Smart-IoT-Birdhouse/wiki/WiFi-acces-point)
 
