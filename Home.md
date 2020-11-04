@@ -18,7 +18,7 @@ When you come near the birdhouse with a device you can connect on the network, g
 [More information about the parts](https://github.com/DriesDebouver/Smart-IoT-Birdhouse/wiki/Parts)
 
 ## Schematic
-Connecting the Raspberry Pi camera module and PIR motion sensor.
+Connecting the Raspberry Pi camera module, PIR motion sensor and a example of a birdhouse.
 
 [Click here](https://github.com/DriesDebouver/Smart-IoT-Birdhouse/wiki/Schematic)
 
