@@ -1,0 +1,1 @@
+https://ukmesh.org/2020/01/26/raspberry-pi-dht22-temp-sensor-and-web-server/
