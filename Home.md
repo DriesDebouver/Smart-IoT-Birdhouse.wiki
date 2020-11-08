@@ -24,15 +24,25 @@ Connecting the Raspberry Pi camera module, PIR motion sensor, DHT11 sensor, BMP2
 [Click here](https://github.com/DriesDebouver/Smart-IoT-Birdhouse/wiki/Schematic)
 
 ## Python program
-Explanation about the Python program.
+Explanation about the Python program that detects motion and records videos.
 
 [Click here](https://github.com/DriesDebouver/Smart-IoT-Birdhouse/wiki/Python-program)
 
-## Installation
+## Temperature monitor
+Explanation about the temperature monitor webserver with two temperature sensors.
+
+[Click here](https://github.com/DriesDebouver/Smart-IoT-Birdhouse/wiki/Temperature-monitor)
+
+# Installation
 ### File sharing
 Explanation about ownCloud and the instructions to install the ownCloud server.
 
 [Click here](https://github.com/DriesDebouver/Smart-IoT-Birdhouse/wiki/File-sharing)
+
+### Temperature webserver
+Explanation about how to install a webserver that shows you the temperature
+
+[Click here](https://github.com/DriesDebouver/Smart-IoT-Birdhouse/wiki/Temperature-webserver)
 
 ### WiFi acces point
 Explanation about the WiFi acces point and how to make one.
