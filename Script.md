@@ -18,5 +18,6 @@
 ![ownCloud local storage](https://github.com/DriesDebouver/Smart-IoT-Birdhouse/blob/main/Owncloud%20local%20storage.PNG)
 
 11. Go back to the ownCloud homepage and you will have your new folder where al your video's will be saved and synchronized.
+12. If you want to see the temperature monitor you need to visit: http://192.168.50.1:8080
 
 [Back to home](https://github.com/DriesDebouver/Smart-IoT-Birdhouse/wiki)
