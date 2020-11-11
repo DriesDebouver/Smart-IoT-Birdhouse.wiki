@@ -1,4 +1,4 @@
-1. Download the included **.zip** file and extract it in the `/home/pi` folder on your Raspberry Pi.
+1. Download the included **Birdhouse.zip** file and extract it in the `/home/pi` folder on your Raspberry Pi.
 2. Open a command line interface and type: **`sudo chmod 777 installationscript.sh`**
 3. Run the installation script by typing: **`sudo ./installationscript.sh`** and wait a very long time... The Raspberry will reboot automatically and will now have a static ip-address wich is `192.168.50.1`
 4. Search for available WiFi networks on your computer and connect to the Raspberry Pi network called **`WildLifeCamera`** with password **`WildLifeCamera`**.
